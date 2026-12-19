@@ -42,14 +42,18 @@
     }
     .card strong { display: block; margin-bottom: 0.25rem; color: var(--text); font-size: 0.95rem; }
     .card span { color: var(--muted); font-size: 0.9rem; }
-    .form-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.5rem;
-      margin-top: 1rem;
-      overflow: hidden;
+    .apply-btn {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.85rem 1.35rem;
+      border-radius: 6px;
+      background: var(--text);
+      color: var(--bg);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
     }
+    .apply-btn:hover { opacity: 0.9; }
     .direct-email { margin-top: 1rem; font-size: 0.9rem; color: var(--muted); }
     .direct-email a { color: var(--text); text-decoration: underline; }
     footer { padding: 2rem 0 1rem; font-size: 0.85rem; color: var(--muted); }
@@ -103,22 +107,8 @@
 
     <section>
       <h2>Apply / Contact</h2>
-      <p>Interested in dialing with RJ Group? Complete the application below to arrange a brief voice check.</p>
-      <div class="form-card">
-        <iframe
-          id="JotFormIFrame-263525846571061"
-          title="Outbound Caller Application"
-          onload="window.parent.scrollTo(0,0)"
-          allowtransparency="true"
-          allow="geolocation; microphone; camera; fullscreen; payment"
-          src="https://form.jotform.com/263525846571061"
-          frameborder="0"
-          style="min-width:100%;max-width:100%;height:539px;border:none;"
-          scrolling="no"
-        ></iframe>
-        <script src="https://cdn.jotform.ms/s/umd/latest/for-form-embed-handler.js"></script>
-        <script>window.jotformEmbedHandler("iframe[id='JotFormIFrame-263525846571061']", "https://form.jotform.com/")</script>
-      </div>
+      <p>Interested in dialing with RJ Group? Open the application below to submit your details and arrange a brief voice check.</p>
+      <a class="apply-btn" href="https://form.jotform.com/263525846571061" target="_blank" rel="noopener noreferrer">Open Caller Application</a>
       <div class="direct-email">
         Direct email: <a href="mailto:rjgroupcontracting@gmail.com">rjgroupcontracting@gmail.com</a>
       </div>
