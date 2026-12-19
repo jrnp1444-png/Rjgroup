@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RJ Group — Western Outbound Referral Desk</title>
+  <style>
+    :root {
+      --bg: #0c0d10;
+      --surface: #14161b;
+      --border: #252832;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header { padding: 2.5rem 0 2rem; border-bottom: 1px solid var(--border); }
+    .brand { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); font-size: 1rem; margin-top: 0.4rem; }
+    section { padding: 2rem 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.75rem; color: var(--accent); }
+    p { color: var(--muted); margin-bottom: 0.75rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .card strong { display: block; margin-bottom: 0.25rem; color: var(--text); font-size: 0.95rem; }
+    .card span { color: var(--muted); font-size: 0.9rem; }
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.5rem;
+      margin-top: 1rem;
+      overflow: hidden;
+    }
+    .direct-email { margin-top: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .direct-email a { color: var(--text); text-decoration: underline; }
+    footer { padding: 2rem 0 1rem; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">RJ Group</div>
+      <div class="subtitle">Western Outbound Referral Desk</div>
+    </header>
+
+    <section>
+      <h2>What We Do</h2>
+      <p>
+        RJ Group connects commercial properties and local businesses with high-ticket service crews across Western markets. We manage partner relationships and daily lead lists while our remote outbound callers handle qualification and outreach.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <strong>Roofing</strong>
+          <span>Commercial roof repairs, inspections, and replacements.</span>
+        </div>
+        <div class="card">
+          <strong>Commercial Cleaning</strong>
+          <span>Ongoing office, retail, and facility maintenance contracts.</span>
+        </div>
+        <div class="card">
+          <strong>Contracting</strong>
+          <span>General commercial trades and property upkeep projects.</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Caller Structure &amp; Payouts</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>8% Commission</strong>
+          <span>Paid on closed deals once the client’s invoice clears.</span>
+        </div>
+        <div class="card">
+          <strong>Flexible Schedule</strong>
+          <span>Set your own hours during Western business times.</span>
+        </div>
+        <div class="card">
+          <strong>Tools Provided</strong>
+          <span>Daily lead lists, script, and calling access supplied.</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Apply / Contact</h2>
+      <p>Interested in dialing with RJ Group? Complete the application below to arrange a brief voice check.</p>
+      <div class="form-card">
+        <iframe
+          id="JotFormIFrame-263525846571061"
+          title="Outbound Caller Application"
+          onload="window.parent.scrollTo(0,0)"
+          allowtransparency="true"
+          allow="geolocation; microphone; camera; fullscreen; payment"
+          src="https://form.jotform.com/263525846571061"
+          frameborder="0"
+          style="min-width:100%;max-width:100%;height:539px;border:none;"
+          scrolling="no"
+        ></iframe>
+        <script src="https://cdn.jotform.ms/s/umd/latest/for-form-embed-handler.js"></script>
+        <script>window.jotformEmbedHandler("iframe[id='JotFormIFrame-263525846571061']", "https://form.jotform.com/")</script>
+      </div>
+      <div class="direct-email">
+        Direct email: <a href="mailto:rjgroupcontracting@gmail.com">rjgroupcontracting@gmail.com</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 RJ Group. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
